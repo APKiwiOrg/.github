@@ -15,7 +15,6 @@ Indie games on our own engine.
 | Game | What it is |
 |---|---|
 | **Grimhollow** | A low-poly, OSRS-style 3D MMO |
-| **Ruinborne** | A 3D MMO set in a ruined world |
 | **Hardpoint** | A real-time 3D tower defense with a pixel-retro look |
 | **Nullwake** | A 2D idle mining game set in deep space |
 | **SpaceGame** | A deterministic 2.5D sci-fi roguelike with online co-op |
