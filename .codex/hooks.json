@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Wiring Git hooks",
+            "command": "git -C \"${CLAUDE_PROJECT_DIR:-.}\" config --local core.hooksPath .githooks"
+          }
+        ]
+      }
+    ]
+  }
+}
